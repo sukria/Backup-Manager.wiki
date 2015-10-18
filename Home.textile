@@ -1,1 +1,3 @@
 Our wiki is located here: "Old Official Wiki":https://web.archive.org/web/20091209054552/http://wiki.backup-manager.org/index.php/Main_Page
+
+[[Installation|Installation]]
