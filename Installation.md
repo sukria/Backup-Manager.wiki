@@ -1,5 +1,5 @@
-# Installation
 ## Install from package
+
 ### Debian / Ubuntu
 Install backup-manager from your distro repository
 
@@ -58,4 +58,3 @@ Just note that the exceptions below are minor and not to be sweated; I list them
 * Man pages: (You don't need to be concerned about this, it is just a note in case something goes wrong.) Technically, the install should put man pages into /usr/local/man and not /usr/local/share/man, which is what happens if you simply do a search-replace of the Makefile. This doesn't really matter since the latter directory is linked to the first one anyway, at least on my system. You may want to check if this is the case on yours. If not, move the contents of /usr/local/share/man to /usr/local/man and make /usr/local/share/man a link to /usr/local/man. 
 
 for info on configuration option please read the documentation.
-
