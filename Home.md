@@ -16,5 +16,4 @@ pages.
 * [[Backup 101]]: Backup primer explaining backup theory, terminology and
   methods.
 
-The full manual for versions 0.7.7 (dev) and 0.6.3 (stable) can be read at the
-[old official wiki](https://web.archive.org/web/20091209054552/http://wiki.backup-manager.org/index.php/Main_Page).
+The full user manual is [part of the Git repository](https://github.com/sukria/Backup-Manager/tree/master/doc).
