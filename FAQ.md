@@ -77,7 +77,7 @@ system. Suggestions include:
 
 ## What do I need to upload to amazon S3?
 
-Backup manager need a few paquages to upload to Amazon S3. You have to install
+Backup manager need a few packages to upload to Amazon S3. You have to install
 `libfile-slurp-perl` and `libnet-amazon-s3-perl` perl libraries.
 
 # Usage
